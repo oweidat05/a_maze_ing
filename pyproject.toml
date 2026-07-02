@@ -1,0 +1,31 @@
+[build-system]
+# Specifies the tools required to build the package
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+# The package name must follow the mazegen-* requirement
+name = "mazegen"
+version = "1.0.0"
+description = "A perfect and imperfect maze generator with BFS solving logic."
+# The README.md is required for the package documentation
+readme = "README.md"
+# Project must be written in Python 3.10 or later
+requires-python = ">=3.10"
+authors = [
+    {name = "nelali", email = "nour.elali@learner.42.tech"},
+    {name = "mowaidat", email = "mohammad-ali.oweidat@learner.42.tech"}
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[tool.setuptools]
+# Only include the logic modules to ensure reusability without the GUI
+# We exclude themes.py as it is strictly for the visualizer
+py-modules = ["maze_generator", "maze_exporter", "maze_solver", "cell", "parser"]
+
+[tool.setuptools.package-data]
+# Ensures any necessary non-python configuration defaults are included if needed
+"*" = ["*.txt"]

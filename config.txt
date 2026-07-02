@@ -1,0 +1,21 @@
+# Maze dimensions
+
+WIDTH=20
+
+HEIGHT=15
+
+# Entry and exit cells
+
+ENTRY=0,0
+
+EXIT=19,14
+
+# Output file
+
+OUTPUT_FILE=maze.txt
+
+# Perfect maze generation
+
+PERFECT=True
+
+SEED=42
